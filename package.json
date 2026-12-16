@@ -1,0 +1,7 @@
+{
+  "name": "financial-advisor",
+  "private": true,
+  "dependencies": {
+    "openai": "^7.76.0"
+  }
+}

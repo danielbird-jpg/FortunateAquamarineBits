@@ -23,3 +23,9 @@ The app runs as a console workflow. It prompts the user interactively for their 
 ## Dependencies
 - `requests` (pip) — HTTP calls to OpenAI and Tavily APIs
 - Python 3.11
+
+## Netlify Web App
+
+Netlify serves `templates/index.html` at `/` and handles `/api/check_intent` and `/api/advise` with a Netlify Function. Run `netlify dev --port 8889` from the repository root to test the web app locally. The Python console app and Flask development server remain separate.
+
+The deployed function uses GPT-4o through the OpenAI SDK and Netlify AI Gateway. Live market context is optional: the function uses Tavily when `TAVILY_API_KEY` is available to it and otherwise answers without live search data.
